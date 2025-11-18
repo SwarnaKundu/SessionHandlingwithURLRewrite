@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="4.0" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+    <servlet>
+        <servlet-name>LoginPage</servlet-name>
+        <servlet-class>servletpack.LoginPage</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>SubPage01</servlet-name>
+        <servlet-class>servletpack.SubPage01</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>SubPage02</servlet-name>
+        <servlet-class>servletpack.SubPage02</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginPage</servlet-name>
+        <url-pattern>/LoginPage</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>SubPage01</servlet-name>
+        <url-pattern>/SubPage01</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>SubPage02</servlet-name>
+        <url-pattern>/SubPage02</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+    <welcome-file-list>
+        <welcome-file>LoginPage</welcome-file>
+    </welcome-file-list>
+</web-app>
